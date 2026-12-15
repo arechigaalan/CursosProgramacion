@@ -61,30 +61,32 @@
     </main>
     <section>
         <h2>Contacto</h2>
-        <form>
+        <form class="formulario">
             <fieldset>
                 <legend>Contáctame llenando todos los campos</legend>
-                <div>
-                    <label>Nombre</label>
-                    <input type="text" placeholder="Alan Aréchiga">
+                <div class="contenedor-campos">
+                    <div class="campo">
+                        <label>Nombre</label>
+                        <input type="text" placeholder="Alan Aréchiga">
+                    </div>
+                    <div class="campo">
+                        <label>Teléfono</label>
+                        <input type="tel" placeholder="4922811737">
+                    </div>
+                    <div class="campo">
+                        <label>Correo</label>
+                        <input type="email" placeholder="alan@correo.com">
+                    </div>
+                    <div class="campo">
+                        <label>Mensaje</label>
+                        <textarea></textarea>
+                    </div>
                 </div>
-                <div>
-                    <label>Teléfono</label>
-                    <input type="tel" placeholder="4922811737">
-                </div>
-                <div>
-                    <label>Correo</label>
-                    <input type="email" placeholder="alan@correo.com">
-                </div>
-                <div>
-                    <label>Mensaje</label>
-                    <textarea></textarea>
-                </div>
-                <input type="submit" value="Enviar">
+                <input class="boton w-100" type="submit" value="Enviar">
             </fieldset>
         </form>
     </section>
-    <footer>
+    <footer class="footer">
         <p>Todos los derechos reservados. Alan Aréchiga Freelancer</p>
     </footer>
 </body>
